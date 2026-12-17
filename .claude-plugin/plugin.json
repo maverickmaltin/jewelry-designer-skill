@@ -1,0 +1,10 @@
+{
+  "name": "jewelry-designer",
+  "description": "Five free Claude skills that turn Claude into your own jewelry designer: design any ring, necklace or bracelet as five versions, see them on a photo of your own hand at their real size, what it should cost so you never get ripped off, the order for the jeweler, and the 3D maker that turns your design into a real 3D model a jeweler can make or you can 3D print to try on. Nothing gets sent or spent until you say yes.",
+  "version": "1.0.0",
+  "author": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "homepage": "https://github.com/maverickmaltin/jewelry-designer-skill",
+  "repository": "https://github.com/maverickmaltin/jewelry-designer-skill",
+  "license": "MIT",
+  "keywords": ["jewelry", "jewelry design", "engagement ring", "ring design", "custom ring", "3D model", "STL", "3D printing", "ring size", "jeweler"]
+}

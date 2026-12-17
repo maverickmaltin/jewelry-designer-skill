@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "jewelry-designer-skill",
+  "description": "The Jewelry Designer skill: five free Claude skills that design your dream ring, show it on your own hand and turn it into a real 3D model",
+  "owner": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "plugins": [
+    {
+      "name": "jewelry-designer",
+      "description": "Five Claude skills for your next piece of jewelry: design it, see it on your hand, what it should cost, the order for the jeweler, and a real 3D model to have it made or print a copy.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/maverickmaltin/jewelry-designer-skill"
+    }
+  ]
+}
